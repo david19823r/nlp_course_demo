@@ -37,3 +37,13 @@
 - [x] **觀測儀表板與報告**：
   - [x] 成功繪製 4 拼圖資料觀測儀表板 (4-Panel Dashboard)。
   - [x] 成功將核心評估指標匯出為根目錄下的 `metrics.json`。
+
+### Week 10：關鍵字檢索 vs 語意檢索 (Retrieval)
+- [x] **環境設定**：安裝 jieba、rank_bm25、scikit-learn、sentence-transformers，並更新 `requirements.txt`；`.gitignore` 新增 `models/`、`data/embeddings/`（模型與向量檔不上傳）。
+- [x] **關鍵字檢索**：jieba 斷詞 + TF-IDF、BM25 (任務 1-A、1-B)。
+- [x] **語意檢索**：用 `bge-small-zh-v1.5` 句向量 + cosine 相似度 (任務 2-A、2-B)。
+- [x] **比較兩種檢索**：10 個校規問題人工判斷 hit@3（tfidf 0.4 / bm25 0.5 / dense 0.8），並自己設計 2 個問題 (任務 3-A～3-C)。
+- **新增的檔案**：
+  - `notebooks/10_setup.ipynb`：課前設定，預先計算 chunks 向量
+  - `notebooks/10_vector_similarity.ipynb`：本週實作（保留輸出）
+  - `week10_retrieval_comparison.json`：三種方法的檢索結果與 hit@3

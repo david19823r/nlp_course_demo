@@ -52,3 +52,11 @@ data/processed/**/*.json
 
 # PDF
 *.pdf
+
+# 課程檔案資料夾 
+week9_midterm/
+week10/
+
+# Week 10：模型與向量檔不上傳
+models/
+data/embeddings/
