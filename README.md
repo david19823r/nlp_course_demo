@@ -47,3 +47,17 @@
   - `notebooks/10_setup.ipynb`：課前設定，預先計算 chunks 向量
   - `notebooks/10_vector_similarity.ipynb`：本週實作（保留輸出）
   - `week10_retrieval_comparison.json`：三種方法的檢索結果與 hit@3
+
+### Week 12: Chunking Strategies & Vector Index
+- [x] **依結構切塊**：執行 `src/rechunk_v2.py`，產生 `data/processed_v2/`（策略 C、D，268 個 chunks）
+- [x] **固定長度 + 重疊**：完成 `fixed_chunks`（策略 B）
+- [x] **向量索引**：儲存 `data/embeddings/week12_v2_emb.npy`（策略 D，第 14 週使用）
+- [x] **自動評估**：完成 `hit_at_k`、`topk_chars`，比較 4 種策略
+  | 策略 | hit@3 | hit@5 |
+  |---|---|---|
+  | A 第8週 | 0.79 | 0.79 |
+  | B 固定長度+重疊 | 0.67 | 0.75 |
+  | C 依條文(無標題) | 0.67 | 0.83 |
+  | D 依條文+標題 | 0.71 | 0.88 |
+- [x] **自己出題**：2 題，看 A、B、D 的排名
+- [ ] (選做) 改一個設定再比較一次
